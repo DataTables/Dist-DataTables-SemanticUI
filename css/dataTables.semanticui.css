@@ -318,6 +318,10 @@ table.dataTable.ui.table td.dt-type-date div.dt-column-header,
 table.dataTable.ui.table td.dt-type-date div.dt-column-footer {
   flex-direction: row-reverse;
 }
+table.dataTable.ui.table th.dt-type-boolean,
+table.dataTable.ui.table td.dt-type-boolean {
+  text-align: center;
+}
 table.dataTable.ui.table th.dt-left,
 table.dataTable.ui.table td.dt-left {
   text-align: left;
